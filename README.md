@@ -136,6 +136,4 @@ ENVISION2026/
 The original ORBIT data, training notebook, caches and artifacts remain together
 so its independent research workflow is not broken by the explorer reorganization.
 
-## 👥 Credits
 
-Built for the **ENVISION Datathon** by team **Hackrats**. This repository is maintained by [Shraddha Agrawal](https://github.com/Shraddha-367). See the technical guides, notebooks and Git history for the original work.
