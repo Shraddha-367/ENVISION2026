@@ -11,6 +11,8 @@
 [![Plotly](https://img.shields.io/badge/Visualization-Plotly-3F4F75?logo=plotly&logoColor=white)](https://plotly.com/python/)
 [![Machine Learning](https://img.shields.io/badge/Study-XGBoost%20%2B%20CNN-0E7490)](OrbitMonitor/README.md)
 
+[![Open the Telemetry Explorer](https://img.shields.io/badge/Live%20Demo-Open%20the%20Telemetry%20Explorer-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://shraddha-envision2026.streamlit.app/)
+
 [Explore the dashboards](#-two-dashboard-experiences) · [Run locally](#-quick-start) · [Model results](#-model-evaluation) · [Repository map](#-repository-map)
 
 </div>
@@ -28,6 +30,8 @@ Two complementary dashboards support different workflows: **PS03 Telemetry Explo
 | **2,123** | **303,493** | **9** | **434** |
 
 Counts refer to the bundled dataset; abnormal labels are recorded dataset labels, not newly generated predictions.
+
+**Data source:** [OPSSAT-AD, v2](https://zenodo.org/records/15108715), recorded telemetry from ESA's OPS-SAT CubeSat. Dataset curator: Bogdan Ruszczak; benchmark researchers: Bogdan Ruszczak, Krzysztof Kotowski, David Evans and Jakub Nalepa. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The two bundled CSV files match the archive's published checksums and were relocated without modifying their contents. See the [benchmark paper](https://doi.org/10.1038/s41597-025-05035-3).
 
 ## 🎛 Two dashboard experiences
 
@@ -101,10 +105,12 @@ The ML application keeps its reproducible, self-contained research workflow in `
 
 ### Public deployment
 
-The lightweight explorer is ready to deploy on Streamlit Community Cloud with:
+**[Open the Telemetry Explorer](https://shraddha-envision2026.streamlit.app/)** — publicly hosted on Streamlit Community Cloud. The separate ORBIT ML dashboard remains available for local use.
+
+Current deployment configuration:
 
 - Repository: `Shraddha-367/ENVISION2026`
-- Branch: `main`
+- Branch: `portfolio-refresh` (keep this branch while the public app uses it)
 - Main file: `streamlit_app.py`
 - Python: 3.12
 
