@@ -1,4 +1,4 @@
-"""Run with: python -m streamlit run PS03_Telemetry_Dashboard.py"""
+"""Recorded satellite telemetry explorer. Run streamlit_app.py from the repository root."""
 from io import BytesIO
 from pathlib import Path
 
@@ -12,13 +12,14 @@ COLORS = {"Normal": "#48c6bc", "Abnormal": "#ff9065"}
 GROUPS = list(COLORS)
 KEY = ["channel", "segment"]
 HERE = Path(__file__).resolve().parent
+DATA = HERE / "data"
 
 
 def csv_source(name):
     upload = st.sidebar.file_uploader(name, type="csv")
     if upload is not None:
         return upload.getvalue()
-    path = HERE / name
+    path = DATA / name
     return path.read_bytes() if path.is_file() else None
 
 
@@ -249,7 +250,7 @@ def main():
     st.markdown('<div class="eyebrow">SPACECRAFT &nbsp; / &nbsp; RECORDED TELEMETRY</div>',unsafe_allow_html=True)
     st.title('Satellite telemetry monitor')
     if a is None or b is None:
-        st.info('Upload both CSVs or place segments.csv and dataset.csv beside this script.');return
+        st.info('Upload both CSVs or place segments.csv and dataset.csv in TelemetryExplorer/data/.');return
     try:
         raw,df=load_data(a,b)
         for k in ['std','n_peaks','len']:
