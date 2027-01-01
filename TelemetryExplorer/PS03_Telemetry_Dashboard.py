@@ -275,6 +275,7 @@ def main():
     if v.empty:
         st.info('No recorded segments match the filters. Try Reset filters.');return
     st.sidebar.caption('Complete segments are selected by their UTC start. The supplied binary anomaly flag defines the two classes.')
+    st.sidebar.caption('Data: [OPSSAT-AD v2](https://zenodo.org/records/15108715) · ESA OPS-SAT telemetry · Bogdan Ruszczak et al. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).')
     st.caption(f'{v.channel.nunique()} channels   ·   {v.start.min():%d %b %Y} – {v.start.max():%d %b %Y} UTC   ·   {len(v):,} of {len(df):,} segments in view')
     for col,(k,val) in zip(st.columns(4),[('Recorded segments',f'{len(v):,}'),('Abnormal segments',f'{v.anomaly.sum():,}'),
             ('Abnormal share',f'{v.anomaly.mean():.1%}'),('Telemetry readings',f'{v.samples.sum():,}')]):
